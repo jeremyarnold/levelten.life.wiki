@@ -3,6 +3,7 @@
 ***
 
 Author: **Briana Wiest**
+
 Book: **101 Essays that will change the way you think**
 
 ***
