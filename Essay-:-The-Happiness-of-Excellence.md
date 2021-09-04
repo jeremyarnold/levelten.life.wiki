@@ -1,8 +1,10 @@
 # the HAPPINESS of EXCELLENCE
 
 ***
-Author : **Briana Wiest **
-Book : **101 Essays that will change the way you think**
+
+Author: **Briana Wiest**
+Book: **101 Essays that will change the way you think**
+
 ***
 
 Eric Greitens says that there are three primary forms of happiness: **the happiness of pleasure, the happiness of grace, and the happiness of excellence** (1) . He compares them to the primary colors, the basis on which the entire spectrum is created.
